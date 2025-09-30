@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio - Martín Beltrán</title>
+  <!-- Bootstrap CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Estilos menores: personalizalos si querés */
+    .hero { background: linear-gradient(90deg,#0d6efd 0%, #0dcaf0 100%); color: #fff; }
+    .profile-img { width:150px; height:150px; object-fit:cover; border-radius:50%; }
+    .section-title { margin-bottom:1rem; padding-bottom:.5rem; border-bottom:2px solid rgba(0,0,0,.05); }
+    .tech-badge { margin: .15rem; }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Martín Beltrán</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#about">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO / PRESENTACIÓN -->
+  <header class="hero py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-8">
+          <h1 class="display-5 fw-bold">Martín Beltrán</h1>
+          <p class="lead">Soy profesor de Tecnología y estudiante de segundo año de la Tecnicatura en Desarrollo de Software. Me apasiona todo lo relacionado con la tecnología: disfruto crear aplicaciones web, trabajar con bases de datos y explorar nuevas herramientas. Mi objetivo es seguir creciendo como programador full-stack e integrar mi experiencia docente con el desarrollo de software.</p>
+          <p class="mt-3">
+            <a href="#contact" class="btn btn-light btn-lg me-2">Contactame</a>
+            <a href="#projects" class="btn btn-outline-light btn-lg">Ver proyectos</a>
+          </p>
+        </div>
+        <div class="col-md-4 text-center mt-4 mt-md-0">
+          <!-- Reemplazá img/profile.jpg por tu foto. -->
+          <img src="img/vaina soja.jpg" alt="Foto de Martín" class="profile-img shadow-lg">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <!-- ABOUT -->
+    <section id="about" class="mb-5">
+      <h2 class="h4 section-title">Sobre mí</h2>
+      <p>Profesor de Tecnología y estudiante de la Tecnicatura en Desarrollo de Software (2º año). Intereses: desarrollo web, bases de datos y enseñanza de tecnologías. Actualmente trabajando en proyectos académicos y personales que integran programación y diseño de interfaces.</p>
+
+      <div class="row mt-4">
+        <div class="col-md-6">
+          <h3 class="h6">Formación</h3>
+          <ul>
+            <li>Tecnicatura en Desarrollo de Software — En curso</li>
+            <li>Cursos y prácticas en: Django, Bootstrap, Git/GitHub</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <h3 class="h6">Experiencia académica</h3>
+          <ul>
+            <li>Proyectos prácticos en Programación 2 y Programación 4</li>
+            <li>Gestión de fichas patrimoniales con Django</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="mb-5">
+      <h2 class="h4 section-title">Proyectos destacados</h2>
+      <div class="row g-4">
+        <!-- Proyecto 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <!-- Reemplazá img/proj1.png por captura del proyecto -->
+            <img src="img/proj_agenda.png" class="card-img-top" alt="Agenda Digital">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Agenda Digital (Java)</h5>
+              <p class="card-text">Aplicación desarrollada como proyecto de Programación 2. Permite gestionar contactos, agregar, editar y eliminar registros. Implementada en Java con enfoque en buenas prácticas y UI básica.</p>
+              <p class="mt-auto"><strong>Tecnologías:</strong> Java, HTML/CSS (fron-end simple), Git.</p>
+              <div class="mt-3">
+                <a href="#" class="card-link">Repositorio</a>
+                <a href="#" class="card-link">Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/proj_fichas.png" class="card-img-top" alt="Gestión de patrimonio">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Gestión de patrimonio (Django)</h5>
+              <p class="card-text">Aplicación web para digitalizar y administrar fichas patrimoniales. Incluye formularios con validación, vistas para listar/editar y uso de Tailwind para estilos. Conexión a SQLite para persistencia.</p>
+              <p class="mt-auto"><strong>Tecnologías:</strong> Python, Django, SQLite, Tailwind CSS.</p>
+              <div class="mt-3">
+                <a href="#" class="card-link">Repositorio</a>
+                <a href="#" class="card-link">Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/proj_entradas.png" class="card-img-top" alt="Sistema de entradas">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Sistema de compra de entradas (HTML/CSS/JS)</h5>
+              <p class="card-text">Interfaz de compra con formularios dinámicos, validaciones en tiempo real, y modales personalizados. Proyecto centrado en UX y lógica del cliente usando JavaScript puro.</p>
+              <p class="mt-auto"><strong>Tecnologías:</strong> HTML, CSS, JavaScript.</p>
+              <div class="mt-3">
+                <a href="#" class="card-link">Repositorio</a>
+                <a href="#" class="card-link">Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="mb-5">
+      <h2 class="h4 section-title">Habilidades técnicas</h2>
+      <div class="mb-3">
+        <span class="badge bg-primary tech-badge">Java</span>
+        <span class="badge bg-primary tech-badge">Python</span>
+        <span class="badge bg-primary tech-badge">JavaScript</span>
+        <span class="badge bg-primary tech-badge">HTML</span>
+        <span class="badge bg-primary tech-badge">CSS / Tailwind / Bootstrap</span>
+        <span class="badge bg-primary tech-badge">Django</span>
+        <span class="badge bg-primary tech-badge">SQLite / MySQL / MongoDB</span>
+        <span class="badge bg-primary tech-badge">Git / GitHub</span>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="mb-5">
+      <h2 class="h4 section-title">Contacto</h2>
+      <p>Podés contactarme por email o ver los repositorios en GitHub. Reemplazá los datos de contacto en el HTML por los tuyos.</p>
+
+      <div class="row">
+        <div class="col-md-6">
+          <ul class="list-unstyled">
+            <li><strong>Email:</strong> <a href="mailto:tu.email@ejemplo.com">tu.email@ejemplo.com</a></li>
+            <li><strong>GitHub:</strong> <a href="#">github.com/tu-usuario</a></li>
+            <li><strong>LinkedIn:</strong> <a href="#">linkedin.com/in/tu-usuario</a></li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <!-- Formulario simple (no funcional) -->
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Nombre</label>
+              <input type="text" id="name" class="form-control" placeholder="Tu nombre">
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Mensaje</label>
+              <textarea id="message" class="form-control" rows="3" placeholder="Escribime..."></textarea>
+            </div>
+            <button type="button" class="btn btn-primary" onclick="window.location.href='mailto:tu.email@ejemplo.com'">Enviar (mailto)</button>
+          </form>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="bg-light py-4">
+    <div class="container text-center small">
+      © Martín Beltrán — Portfolio académico (Programación 4)
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!--
+    INSTRUCCIONES RÁPIDAS (EDITAR ESTE ARCHIVO):
+    1) Reemplazá img/profile.jpg por tu foto (carpeta ./img). Si no querés foto, podés quitar el <img>.
+    2) Cambiá los textos de Presentación, Formación y Proyectos según convenga.
+    3) Añadí capturas en ./img y actualizá los src (proj_agenda.png, proj_fichas.png, proj_entradas.png).
+    4) Actualizá los enlaces a repositorios y demos en cada tarjeta.
+    5) Para probar localmente: abrí el archivo en el navegador o usá la extensión Live Server en VS Code.
+    6) Para entregar: podés subir el proyecto a GitHub y activar GitHub Pages o exportar a PDF (Imprimir -> Guardar como PDF).
+  -->
+</body>
+</html>
